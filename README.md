@@ -1,0 +1,1 @@
+# G-Scapes-Redirect-Link
